@@ -1,0 +1,20 @@
+{
+  "name": "celery_singleton",
+  "package": "celery-singleton",
+  "version": "1.0.0",
+  "title": "مكتبة celery_singleton — مكتبة celery_singleton للغة APL للغة APL",
+  "description": "مكتبة celery_singleton للغة APL. كلمات عربية للغة APL تلف حزمة celery_singleton.",
+  "entry": "celery_singleton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "celery-singleton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "celery_singleton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-celery_singleton"
+}
